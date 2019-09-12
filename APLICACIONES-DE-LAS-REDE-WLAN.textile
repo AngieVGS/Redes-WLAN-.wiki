@@ -1,0 +1,27 @@
+# * Ampliación de redes LAN
+En la Figura 17.1 se muestra una configuración sencilla de una LAN inalámbrica típica en
+muchos entornos. Existe una LAN troncal cableada, como una Ethernet, que conecta varios servidores,
+estaciones de trabajo y uno o más puentes o dispositivos de encaminamiento para la comunicación
+con otras redes. Adicionalmente, existe un módulo de control (CM, Control Module) que
+funciona como interfaz con la LAN inalámbrica. El módulo de control incluye funciones propias
+de un puente o de un dispositivo de encaminamiento para conectar la LAN inalámbrica con la troncal.
+Además, se incluye algún tipo de lógica de control de acceso, como por ejemplo un esquema
+de sondeo o uno de paso de testigo, para regular el acceso de los sistemas finales. Hemos de destacar
+que algunos de los sistemas finales son dispositivos independientes, como estaciones de trabajo
+y servidores. Los concentradores (hub) u otros módulos de usuario (UM, User Module) que controlan
+varias estaciones fuera de una LAN cableada pueden también formar parte de la LAN inalámbrica.
+La configuración de la Figura 17.1 se denomina LAN inalámbrica de celda única, ya que todos
+los sistemas finales inalámbricos se encuentran en el dominio de un único módulo de control.
+
+!https://image2.slideserve.com/4176986/lan-inal-mbrica-de-una-celda-l.jpg(Lan de celda unica)!
+
+Otra configuración común, sugerida en la Figura 17.2, es una LAN inalámbrica de celdas múltiples. En
+este caso existen varios módulos de control interconectados por una LAN cableada. Cada módulo
+de control da servicio a varios sistemas finales inalámbricos dentro de su rango de transmisión. Por
+ejemplo, con una LAN de infrarrojos, la transmisión se encuentra limitada a una sola habitación,
+por lo que se necesita una celda en cada habitación de un edificio de oficinas que precise de soporte
+inalámbrico.
+!https://slideplayer.es/slide/4587634/14/images/49/LAN+inal%C3%A1mbrica+multicelda.jpg(Ejemplo de configuración de una LAN inalámbrica de celdas múltiples)!
+# * Interconexión de edificios
+# * Acceso nómada
+# * Trabajo en red ad hoc
