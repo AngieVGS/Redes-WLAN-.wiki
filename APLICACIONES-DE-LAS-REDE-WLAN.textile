@@ -1,6 +1,6 @@
 # * Ampliación de redes LAN
-En la Figura 17.1 se muestra una configuración sencilla de una LAN inalámbrica típica en
-muchos entornos. Existe una LAN troncal cableada, como una Ethernet, que conecta varios servidores,
+
+Existe una LAN troncal cableada, como una Ethernet, que conecta varios servidores,
 estaciones de trabajo y uno o más puentes o dispositivos de encaminamiento para la comunicación
 con otras redes. Adicionalmente, existe un módulo de control (CM, Control Module) que
 funciona como interfaz con la LAN inalámbrica. El módulo de control incluye funciones propias
@@ -22,6 +22,13 @@ ejemplo, con una LAN de infrarrojos, la transmisión se encuentra limitada a una
 por lo que se necesita una celda en cada habitación de un edificio de oficinas que precise de soporte
 inalámbrico.
 !https://slideplayer.es/slide/4587634/14/images/49/LAN+inal%C3%A1mbrica+multicelda.jpg(Ejemplo de configuración de una LAN inalámbrica de celdas múltiples)!
+
 # * Interconexión de edificios
+En este caso se usa un enlace punto a punto inalámbrico entre los dos edificios. Los dispositivos
+así conectados son, generalmente, puentes o dispositivos de encaminamiento.
+!https://www.networking-team.com/wp-content/uploads/2011/01/conexion-ente-edificios.jpg(Conexion entre edificios)!
 # * Acceso nómada
+Este tipo de red permite que los usuarios de una red puedan tener una conexión estable sin que este cableada y puedes desplazarse por la Zona de cobertura sin ninguna falla, esto es de gran ayuda en campus universitarios, o centros financieros situados lejos del conjunto de edificios. 
 # * Trabajo en red ad hoc
+Con estas redes se pueden crear LAN inalambricas sin infrastructura que permite establecer una red temporal. Estas son usadas en reuniones, conferencias o citas de negocio donde no es necesario que la red sea permanente. 
+!http://intelaf.files.wordpress.com/2010/07/logo-inicial1.png(Red Ad hoc)!
